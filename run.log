@@ -1,0 +1,25 @@
+2026-03-28 06:11:09 | INFO     | ============================================================
+2026-03-28 06:11:09 | INFO     | MLOps Pipeline Job STARTED
+2026-03-28 06:11:09 | INFO     | ============================================================
+2026-03-28 06:11:09 | INFO     | Loading config from: config.yaml
+2026-03-28 06:11:09 | INFO     | Config validated — seed=42, window=5, version=v1
+2026-03-28 06:11:09 | INFO     | Random seed set to: 42
+2026-03-28 06:11:09 | INFO     | Loading dataset from: data.csv
+2026-03-28 06:11:09 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-03-28 06:11:09 | INFO     | Computing rolling mean with window=5
+2026-03-28 06:11:09 | INFO     | Rolling mean computed — first 4 rows have NaN (excluded from signal)
+2026-03-28 06:11:09 | INFO     | Generating binary signal: 1 if close > rolling_mean, else 0
+2026-03-28 06:11:09 | INFO     | Signal generation complete — 9996 valid rows, signal_rate=0.4991
+2026-03-28 06:11:09 | INFO     | Metrics written to: metrics.json
+2026-03-28 06:11:09 | INFO     | ------------------------------------------------------------
+2026-03-28 06:11:09 | INFO     | METRICS SUMMARY
+2026-03-28 06:11:09 | INFO     |   version: v1
+2026-03-28 06:11:09 | INFO     |   rows_processed: 9996
+2026-03-28 06:11:09 | INFO     |   metric: signal_rate
+2026-03-28 06:11:09 | INFO     |   value: 0.4991
+2026-03-28 06:11:09 | INFO     |   latency_ms: 21
+2026-03-28 06:11:09 | INFO     |   seed: 42
+2026-03-28 06:11:09 | INFO     |   status: success
+2026-03-28 06:11:09 | INFO     | ------------------------------------------------------------
+2026-03-28 06:11:09 | INFO     | MLOps Pipeline Job COMPLETED — status: success
+2026-03-28 06:11:09 | INFO     | ============================================================
